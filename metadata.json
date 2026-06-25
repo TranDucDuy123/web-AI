@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Nguyen Minh - Digital Marketing \u0026 Website Consultant",
+  "description": "Website thương hiệu cá nhân của Nguyễn Minh - Chuyên gia thiết kế website chuẩn SEO, chuyển đổi số và tư vấn hệ thống thu hút khách hàng bền vững. dùng công nghệ react + vite\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
